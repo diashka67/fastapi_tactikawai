@@ -1,4 +1,4 @@
-# Запуск по HTTPS:  python file.py   (потом открыть https://localhost:8000)  uvicorn file:app --reload --ssl-keyfile=key.pem --ssl-certfile=cert.pem
+# uvicorn file:app --reload --ssl-keyfile=key.pem --ssl-certfile=cert.pem
 import csv
 import hashlib
 import ipaddress
